@@ -167,8 +167,8 @@ finance-intelligence-system/
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/sugapriya-k/Final-Year-Project.git
-   cd Final-Year-Project
+   git clone https://github.com/shaurya0505/AI-Powered-Personal-Finance-Intelligence-System.git
+   cd Finance
 2. **Create Virtual Environment**
    ```bash
    python -m venv venv
