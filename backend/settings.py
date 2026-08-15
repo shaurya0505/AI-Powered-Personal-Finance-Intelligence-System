@@ -138,9 +138,9 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'finance_tracker',
         'USER': 'postgres',
-        'PASSWORD': 'suga',
+        'PASSWORD': 'shau@1405Rya',
         'HOST': 'localhost',
-        'PORT': '5432',
+        'PORT': '1405',
     }
 }
 
